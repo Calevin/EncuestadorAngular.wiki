@@ -10,5 +10,7 @@ ng g c paginas/encuesta --dry-run
 // Creacion modulo
 ng g m componentes/componentes --flat --dry-run
 
+// Creacion componentes
 ng g c componentes/navbar --dry-run
+ng g c componentes/grafico-barra-horinzontal
 ```
