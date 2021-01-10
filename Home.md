@@ -13,4 +13,10 @@ ng g m componentes/componentes --flat --dry-run
 // Creacion componentes
 ng g c componentes/navbar --dry-run
 ng g c componentes/grafico-barra-horinzontal
+
+// Instalaciones para gráficos
+
+npm install @angular/cdk --save
+npm install @swimlane/ngx-charts --save
+
 ```
