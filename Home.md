@@ -18,5 +18,6 @@ ng g c componentes/grafico-barra-horinzontal
 npm install @angular/cdk --save
 npm install @swimlane/ngx-charts --save
 
-
+// Instalaciones para alerts
+npm install sweetalert2
 ```
